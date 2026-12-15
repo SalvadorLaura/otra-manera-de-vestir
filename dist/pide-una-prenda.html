@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Pide una prenda</title>
+<meta name="claude:search" content="Dinos qué prenda o personaje quieres encontrar.">
+<meta name="description" content="Dinos qué prenda o personaje quieres encontrar.">
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+<header class="top"><a class="brand" href="index.html">OTRA MANERA <small>/ de vestir</small></a><nav><a href="pide-una-prenda.html">Pide una prenda</a><button id="favbtn" type="button">Mis favoritos</button></nav></header>
+<main><div class="wrap"><h1 style="font:38px Georgia,serif">Pide una prenda</h1>
+<p>Dinos de qué serie, qué personaje y qué prenda. También puedes proponer un personaje nuevo. Lo que más se pida lo trabajamos primero.</p><p class="empty"><span class="pending">PENDIENTE</span> Enlazar el formulario (formulario_url en data/site.json).</p></div></main>
+<footer>
+<p><strong>Aviso de afiliación.</strong> Algunos enlaces de esta web son de afiliado: si compras a través de ellos, podemos recibir una comisión sin coste extra para ti.</p>
+<p>Proyecto editorial independiente, sin relación con las series, cadenas o marcas citadas. No usamos fotografías de las series: las ilustraciones son propias. Los looks son reinterpretaciones, no identificaciones exactas salvo indicación expresa.</p>
+<ul><li><a href="aviso-legal.html">Aviso legal</a></li><li><a href="privacidad.html">Privacidad</a></li><li><a href="cookies.html">Cookies</a></li></ul>
+</footer>
+<dialog id="favdlg" style="border:0;border-radius:14px;background:#f5f0e9;color:#292923;max-width:640px;width:94%;padding:22px"></dialog>
+<script>
+var CH=[{"s": "vicky", "n": "Vicky", "t": "Envidiosa"}, {"s": "sylvie", "n": "Sylvie Grateau", "t": "Emily in Paris"}, {"s": "carrie", "n": "Carrie Bradshaw", "t": "Sexo en Nueva York y And Just Like That"}, {"s": "liz", "n": "Liz", "t": "Terapia sin filtros"}, {"s": "maeve", "n": "Maeve", "t": "Tierra de mafiosos"}, {"s": "margo", "n": "Margo", "t": "The Hunting Wives"}, {"s": "luz", "n": "Luz", "t": "Machos Alfa"}, {"s": "gaby", "n": "Gaby", "t": "Terapia sin filtros"}, {"s": "deborah", "n": "Deborah", "t": "Hacks"}, {"s": "sonsoles", "n": "Sonsoles", "t": "Y ahora Sonsoles"}];
+function getFav(){try{return JSON.parse(localStorage.getItem('fav')||'[]')}catch(x){return []}}
+function setFav(a){try{localStorage.setItem('fav',JSON.stringify(a))}catch(x){}}
+document.getElementById('favbtn').onclick=function(){
+ var f=getFav(),d=document.getElementById('favdlg');
+ var l=CH.filter(function(c){return f.indexOf(c.s)>-1}).map(function(c){return '<li><a href="'+c.s+'.html">'+c.n+'</a> <span class="muted">'+c.t+'</span></li>'}).join('');
+ d.innerHTML='<button type="button" id="favx" style="float:right">Cerrar</button><h2 style="margin-top:0">Mis favoritos</h2>'+(l?'<ul>'+l+'</ul>':'<p>Todavía no has guardado ninguno.</p>');
+ document.getElementById('favx').onclick=function(){d.close()};
+ if(d.showModal)d.showModal();
+};
+
+</script>
+<!-- Cloudflare Web Analytics: pega aqui el snippet (data/site.json, analytics_token) -->
+</body>
+</html>

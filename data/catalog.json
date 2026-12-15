@@ -1,0 +1,489 @@
+{
+ "personajes": [
+  {
+   "slug": "vicky",
+   "nombre": "Vicky",
+   "serie": "Envidiosa",
+   "color": "#9b1c31",
+   "forma": "trench",
+   "gancho": "Rojos profundos, azul marino y texturas con carácter.",
+   "estilo": "El vestuario de Vicky en la tercera temporada juega con rojos intensos, azules marinos y neutros sofisticados, con prendas de estampados exclusivos, texturas marcadas y patronaje muy trabajado. Mezcla lo romántico con lo contundente: encaje y tweed, estampado de inspiración sesentera y denim bordado. Funciona porque cada prenda tiene una idea, no porque siga una tendencia.",
+   "piezas": [
+    {
+     "tipo": "Trench midi",
+     "buscar": "Largo por debajo de la rodilla, manga con detalle de encaje o crochet, cinturón que se pueda quitar. Un trench ligero sirve en entretiempo y en invierno con jersey fino debajo.",
+     "ajuste": "Si tienes pecho o cadera marcados, elige trench con cierre cruzado y cinturón: marca cintura sin apretar. Con torso corto, que el cinturón quede algo por encima del ombligo."
+    },
+    {
+     "tipo": "Chaleco de tweed holgado",
+     "buscar": "Tejido con textura, cierres metálicos visibles, corte recto que no se pegue al cuerpo. Se lleva sobre camisa, vestido de punto o camiseta.",
+     "ajuste": "El corte holgado perdona vientre y cintura. Mira que el largo termine en la cadera o justo por debajo, y que el escote en V no quede cerrado."
+    },
+    {
+     "tipo": "Chaqueta ligera de encaje estampado con falda a juego",
+     "buscar": "Conjunto de dos piezas con forro o ropa interior en tono, para poder separar las prendas y usarlas por separado.",
+     "ajuste": "Falda con goma ancha o cierre lateral cómodo, y largo a media pantorrilla si prefieres cubrir rodillas."
+    },
+    {
+     "tipo": "Trench de denim",
+     "buscar": "Denim blando, no rígido, con caída. El bordado en la espalda es el detalle que la distingue; se puede imitar con parches o bordado a mano.",
+     "ajuste": "Con poca altura, mejor que no pase de media pantorrilla. Con hombros anchos, evita hombrera marcada."
+    }
+   ],
+   "hack": {
+    "titulo": "Bordado en la espalda de un trench de denim que ya tienes",
+    "dificultad": "Media",
+    "reversible": "Sí, si usas parche termoadhesivo o aplique cosido con puntadas grandes",
+    "pasos": [
+     "Dibuja el motivo en papel del tamaño de tus omóplatos.",
+     "Colócalo con alfileres sobre la espalda y comprueba la altura frente al espejo.",
+     "Borda con hilo grueso o cose un aplique comprado aparte.",
+     "Retira el papel y plancha por el revés con paño."
+    ]
+   },
+   "fuentes": [
+    {
+     "titulo": "Caras (Perfil): el vestuario de Vicky en Envidiosa",
+     "url": "https://caras.perfil.com/noticias/celebridades/look-vicky-envidiosa-secretos-vestuario-serie-griselda-siciliani-arrasa-netflix.phtml"
+    }
+   ],
+   "nota_fuente": "La ropa de Vicky la firma la marca argentina María Paez. La lectura emocional del vestuario procede del área de marketing de esa marca, no de la producción de la serie.",
+   "items": [
+    {
+     "comercio": "Mango",
+     "titulo": "Trench midi cinturón (beige o negro)",
+     "url": "https://shop.mango.com/es/es/p/mujer/abrigos/gabardinas-y-parkas/trench-midi-cinturon/37046353/08/00",
+     "precio": "69,99 €",
+     "nota": "Doble botonadura y cinturón. Tallas S a XL disponibles, talla grande: pide una menos.",
+     "visto": "2026-12-15"
+    },
+    {
+     "comercio": "Mango",
+     "titulo": "Trench midi cinturón (verde oliva)",
+     "url": "https://shop.mango.com/es/es/p/mujer/abrigos/gabardinas-y-parkas/trench-midi-cinturon/37044788/37/00",
+     "precio": "45,99 € (antes 69,99 €)",
+     "nota": "Mismo patrón en caqui, más cercano a su paleta. Tallas S a XXL, las grandes con pocas unidades.",
+     "visto": "2026-12-15"
+    },
+    {
+     "comercio": "COS",
+     "titulo": "Gabardina de denim oversize índigo",
+     "url": "https://www.cos.com/es-es/women/womenswear/coatsjackets/coats/product/oversized-denim-trench-coat-indigo-1272422001",
+     "precio": "195 €",
+     "nota": "Para el trench de denim. No lleva el bordado de la espalda; ver el hack.",
+     "visto": "2026-12-15"
+    }
+   ],
+   "grupo": "buscados",
+   "tags": [
+    "Color"
+   ],
+   "hack_facil": false
+  },
+  {
+   "slug": "sylvie",
+   "nombre": "Sylvie Grateau",
+   "serie": "Emily in Paris",
+   "color": "#1f2430",
+   "forma": "blazer",
+   "gancho": "Negro, sastrería y accesorios que hacen todo el trabajo.",
+   "estilo": "Sylvie es el personaje que más se cita cuando se habla de estilo adulto en la serie. Su vestuario lo firma la diseñadora Marylin Fitoussi, con Patricia Field como consultora. La prensa destaca los looks totalmente negros, la sastrería estructurada, las piezas básicas de fondo de armario y los accesorios. La idea de fondo: pocas prendas bien cortadas y repetidas con criterio, sin perseguir tendencias pasajeras.",
+   "piezas": [
+    {
+     "tipo": "Americana estructurada negra",
+     "buscar": "Hombro definido pero sin exagerar, tejido con cuerpo, botonadura sencilla. Comprueba que los brazos se muevan sin tirar de la espalda.",
+     "ajuste": "Con pecho generoso, americana cruzada o de un botón alto evita que se abra. Con cadera ancha, que el largo cubra o termine por encima de la parte más ancha, nunca justo en ella."
+    },
+    {
+     "tipo": "Conjunto de dos piezas para la oficina",
+     "buscar": "Falda o pantalón del mismo tejido que la chaqueta, para llevar el conjunto entero o separarlo.",
+     "ajuste": "Pantalón de talle alto con goma o cierre cómodo si tienes vientre; falda lápiz con vuelo ligero si prefieres más libertad."
+    },
+    {
+     "tipo": "Vestido negro de línea limpia",
+     "buscar": "Tejido opaco con caída, sin adornos que compitan con los accesorios. Un negro profundo se nota más que uno desvaído.",
+     "ajuste": "Corte evasé o cruzado favorece la mayoría de morfologías. Con torso largo, busca cintura algo baja; con torso corto, cintura alta."
+    },
+    {
+     "tipo": "Accesorios de carácter",
+     "buscar": "Pañuelo de seda, cinturón fino, pendientes grandes. Son lo que convierte un negro básico en un look reconocible.",
+     "ajuste": "Pañuelo anudado al cuello alarga el escote; cinturón fino en la cintura natural sin apretar."
+    }
+   ],
+   "hack": {
+    "titulo": "Convertir un blazer básico en una pieza de sastrería",
+    "dificultad": "Baja",
+    "reversible": "Sí, todo se puede deshacer",
+    "pasos": [
+     "Quita el forro de hombrera si es muy marcado, o añade una hombrera fina si te falta estructura.",
+     "Cambia los botones por otros de metal o pasta oscura.",
+     "Plancha las solapas con vapor y paño para que queden planas.",
+     "Acorta o alarga las mangas si no te caen sobre la muñeca."
+    ]
+   },
+   "fuentes": [
+    {
+     "titulo": "El Debate: Sylvie y el estilo de las mujeres de 50 años",
+     "url": "https://www.eldebate.com/estilo-vida/moda/20220101/sylvie-emily-paris-como-estilo-mujeres-50-anos-vuelve-protagonista.html"
+    },
+    {
+     "titulo": "Yahoo Style: los secretos del look de Sylvie",
+     "url": "https://uk.style.yahoo.com/costume-designer-behind-emily-paris-120750470.html"
+    },
+    {
+     "titulo": "El Cronista: Marylin Fitoussi y Patricia Field",
+     "url": "https://www.cronista.com/espana/peliculas-series/netflix-por-que-emily-in-paris-revoluciono-el-mundo-de-la-moda-y-no-podras-dejar-de-verla"
+    }
+   ],
+   "nota_fuente": "",
+   "items": [
+    {
+     "comercio": "Mango",
+     "titulo": "Blazer traje doble botonadura",
+     "url": "https://shop.mango.com/es/es/p/mujer/blazers/blazer-traje-doble-botonadura/47091542/56/01",
+     "precio": "79,99 €",
+     "nota": "El color de la ficha es azul marino, no negro. Tallas XS a XL disponibles.",
+     "visto": "2026-12-15"
+    }
+   ],
+   "grupo": "buscados",
+   "tags": [
+    "Sastrería"
+   ],
+   "hack_facil": true
+  },
+  {
+   "slug": "carrie",
+   "nombre": "Carrie Bradshaw",
+   "serie": "Sexo en Nueva York y And Just Like That",
+   "color": "#c0407a",
+   "forma": "vestido",
+   "gancho": "El tutú, el vestido de periódico y la mezcla sin miedo.",
+   "estilo": "Carrie es una de las referencias de estilo televisivo más buscadas de la historia, con dos prendas que todo el mundo reconoce: el tutú y el vestido de periódico. En And Just Like That el vestuario lo firman Molly Rogers y Danny Santiago, y el personaje ya está en los cincuenta. Lo que se puede copiar no es una prenda concreta sino un método: una pieza protagonista, mezcla de épocas y precios, y un accesorio que sorprende.",
+   "piezas": [
+    {
+     "tipo": "Falda de tul o tutú",
+     "buscar": "Tul con cuerpo suficiente para mantener el vuelo, cintura elástica ancha. Funciona con camiseta lisa o con camisa blanca.",
+     "ajuste": "Con cadera ancha, mejor falda de tul en capas finas, sin mucho volumen en la zona de la cadera. Con poca altura, largo a media pantorrilla o por la rodilla."
+    },
+    {
+     "tipo": "Vestido estampado",
+     "buscar": "Estampado grande, tipo titular o gráfico, en tejido con caída. Un vestido camisero estampado es la versión más fácil de llevar.",
+     "ajuste": "Corte cruzado o camisero con cinturón elástico se adapta a cintura y pecho distintos."
+    },
+    {
+     "tipo": "Zapato o complemento protagonista",
+     "buscar": "Un elemento que llame la atención: color, brillo o forma. El resto del look puede ser sencillo.",
+     "ajuste": "Prioriza un tacón bajo o plano con suela cómoda. El carácter lo pone el color, no la altura."
+    },
+    {
+     "tipo": "Mezcla de capas",
+     "buscar": "Chaqueta de punto sobre vestido de seda, cinturón sobre abrigo. Combinar texturas distintas en tonos cercanos.",
+     "ajuste": "Capas largas y verticales alargan la figura; capas cortas a la altura de la cadera la ensanchan."
+    }
+   ],
+   "hack": {
+    "titulo": "Un vestido camisero estampado a partir de una camisa larga y un pañuelo",
+    "dificultad": "Baja",
+    "reversible": "Sí, todo se sujeta con alfileres o cinturón",
+    "pasos": [
+     "Elige una camisa larga, de hombre si es posible, y abróchala hasta donde te favorezca.",
+     "Anuda un pañuelo estampado como cinturón o al cuello.",
+     "Remanga la manga con un doblez ancho.",
+     "Completa con medias lisas y un zapato de color."
+    ]
+   },
+   "fuentes": [],
+   "nota_fuente": "El estilo de Carrie se ha descrito sobre todo en medios de moda en inglés; los datos de vestuario de And Just Like That pendientes de contrastar con fuente oficial.",
+   "items": [],
+   "grupo": "buscados",
+   "tags": [
+    "Color",
+    "Cotidiano"
+   ],
+   "hack_facil": true
+  },
+  {
+   "slug": "liz",
+   "nombre": "Liz",
+   "serie": "Terapia sin filtros",
+   "color": "#2d7a6b",
+   "forma": "cardigan",
+   "gancho": "Casual con carácter",
+   "estilo": "Americana de pana marrón, camisa y vaqueros rectos. Es una reinterpretación editorial del estilo del personaje, no un look exacto de un episodio.",
+   "piezas": [
+    {
+     "tipo": "Americana de pana y denim",
+     "buscar": "Pana de canalé fino, hombro natural, vaqueros rectos de tiro medio. Una camisa lisa debajo basta.",
+     "ajuste": "Comprueba largo de torso y manga, espacio en pecho y abdomen, amplitud de cadera y movilidad de brazos."
+    }
+   ],
+   "hack": {
+    "titulo": "Puños de canalé en una americana propia",
+    "dificultad": "Baja",
+    "reversible": "Sí, si hilvanas antes de coser",
+    "pasos": [
+     "Hilvana el canalé en el puño y prueba cómo cae.",
+     "Comprueba el paso de la mano y el forro.",
+     "Cose solo cuando el ajuste sea el que quieres."
+    ]
+   },
+   "fuentes": [],
+   "nota_fuente": "Sin datos verificados sobre el vestuario del personaje. Página en prueba.",
+   "items": [
+    {
+     "comercio": "H&M",
+     "titulo": "Americana de pana marrón oscuro",
+     "url": "https://www2.hm.com/es_es/productpage.1302939001.html",
+     "precio": "44,99 €",
+     "nota": "Solapa de muesca, botonadura sencilla, forrada.",
+     "visto": "2026-12-15"
+    },
+    {
+     "comercio": "Mango",
+     "titulo": "Jeans rectos tiro medio (azul medio)",
+     "url": "https://shop.mango.com/es/es/p/mujer/vaqueros/straight/jeans-rectos-tiro-medio/37005888/TM/00",
+     "precio": "29,99 €",
+     "nota": "Para combinar con la americana. Pocas unidades en varias tallas.",
+     "visto": "2026-12-15"
+    }
+   ],
+   "grupo": "pruebas",
+   "tags": [
+    "Cotidiano",
+    "Sastrería"
+   ],
+   "hack_facil": true
+  },
+  {
+   "slug": "maeve",
+   "nombre": "Maeve",
+   "serie": "Tierra de mafiosos",
+   "color": "#66715b",
+   "forma": "blazer",
+   "gancho": "Carácter británico",
+   "estilo": "Chaqueta estructurada, punto fino y pantalón recto. Reinterpretación editorial, no un look exacto de un episodio.",
+   "piezas": [
+    {
+     "tipo": "Capas estructuradas",
+     "buscar": "Chaqueta estructurada, punto fino y pantalón recto.",
+     "ajuste": "Comprueba largo de torso y manga, espacio en pecho y abdomen, amplitud de cadera y movilidad de brazos."
+    }
+   ],
+   "hack": {
+    "titulo": "Añade un broche desmontable a la solapa",
+    "dificultad": "Baja",
+    "reversible": "Sí",
+    "pasos": [
+     "Añade un broche desmontable a la solapa."
+    ]
+   },
+   "fuentes": [],
+   "nota_fuente": "Sin datos verificados sobre el vestuario del personaje. Página en prueba.",
+   "items": [
+    {
+     "comercio": "Mango Outlet",
+     "titulo": "Blazer traje recto (verde pastel)",
+     "url": "https://www.mangooutlet.com/es/es/p/mujer/blazers/blazer-traje-recto/87037911/40/00",
+     "precio": "39,99 € (antes 79,99 €)",
+     "nota": "Verde pastel, más claro que el verde del personaje. Tallas XS a XL con pocas unidades.",
+     "visto": "2026-12-15"
+    }
+   ],
+   "grupo": "pruebas",
+   "tags": [
+    "Sastrería"
+   ],
+   "hack_facil": true
+  },
+  {
+   "slug": "margo",
+   "nombre": "Margo",
+   "serie": "The Hunting Wives",
+   "color": "#9b514d",
+   "forma": "blazer",
+   "gancho": "Sofisticación audaz",
+   "estilo": "Chaqueta de color, top liso y pendientes expresivos. Reinterpretación editorial, no un look exacto de un episodio.",
+   "piezas": [
+    {
+     "tipo": "Color y contraste",
+     "buscar": "Chaqueta de color, top liso y pendientes expresivos.",
+     "ajuste": "Comprueba largo de torso y manga, espacio en pecho y abdomen, amplitud de cadera y movilidad de brazos."
+    }
+   ],
+   "hack": {
+    "titulo": "Reutiliza un pañuelo como detalle desmontable",
+    "dificultad": "Baja",
+    "reversible": "Sí",
+    "pasos": [
+     "Reutiliza un pañuelo como detalle desmontable."
+    ]
+   },
+   "fuentes": [],
+   "nota_fuente": "Sin datos verificados sobre el vestuario del personaje. Página en prueba.",
+   "items": [],
+   "grupo": "pruebas",
+   "tags": [
+    "Color"
+   ],
+   "hack_facil": true
+  },
+  {
+   "slug": "luz",
+   "nombre": "Luz",
+   "serie": "Machos Alfa",
+   "color": "#a68d72",
+   "forma": "blazer",
+   "gancho": "Urbano y sofisticado",
+   "estilo": "Americana marrón, camiseta y pantalón amplio. Reinterpretación editorial, no un look exacto de un episodio.",
+   "piezas": [
+    {
+     "tipo": "Neutros urbanos",
+     "buscar": "Americana marrón, camiseta y pantalón amplio.",
+     "ajuste": "Comprueba largo de torso y manga, espacio en pecho y abdomen, amplitud de cadera y movilidad de brazos."
+    }
+   ],
+   "hack": {
+    "titulo": "Prueba un cinturón sobre la americana sin modificarla",
+    "dificultad": "Baja",
+    "reversible": "Sí",
+    "pasos": [
+     "Prueba un cinturón sobre la americana sin modificarla."
+    ]
+   },
+   "fuentes": [],
+   "nota_fuente": "Sin datos verificados sobre el vestuario del personaje. Página en prueba.",
+   "items": [
+    {
+     "comercio": "H&M",
+     "titulo": "Americana de pana marrón oscuro",
+     "url": "https://www2.hm.com/es_es/productpage.1302939001.html",
+     "precio": "44,99 €",
+     "nota": "Para la americana marrón.",
+     "visto": "2026-12-15"
+    },
+    {
+     "comercio": "H&M",
+     "titulo": "Pantalón sastre marrón oscuro de pierna ancha",
+     "url": "https://www2.hm.com/es_es/productpage.1330513001.html",
+     "precio": "29,99 €",
+     "nota": "Pinzas, raya y bolsillos laterales.",
+     "visto": "2026-12-15"
+    }
+   ],
+   "grupo": "pruebas",
+   "tags": [
+    "Cotidiano",
+    "Sastrería"
+   ],
+   "hack_facil": true
+  },
+  {
+   "slug": "gaby",
+   "nombre": "Gaby",
+   "serie": "Terapia sin filtros",
+   "color": "#526d91",
+   "forma": "blazer",
+   "gancho": "Color creativo",
+   "estilo": "Americana de color y accesorios contrastantes. Reinterpretación editorial, no un look exacto de un episodio.",
+   "piezas": [
+    {
+     "tipo": "Color en capas",
+     "buscar": "Americana de color y accesorios contrastantes.",
+     "ajuste": "Comprueba largo de torso y manga, espacio en pecho y abdomen, amplitud de cadera y movilidad de brazos."
+    }
+   ],
+   "hack": {
+    "titulo": "Combina botones de colores en una prenda sencilla",
+    "dificultad": "Baja",
+    "reversible": "Sí",
+    "pasos": [
+     "Combina botones de colores en una prenda sencilla."
+    ]
+   },
+   "fuentes": [],
+   "nota_fuente": "Sin datos verificados sobre el vestuario del personaje. Página en prueba.",
+   "items": [],
+   "grupo": "pruebas",
+   "tags": [
+    "Color"
+   ],
+   "hack_facil": true
+  },
+  {
+   "slug": "deborah",
+   "nombre": "Deborah",
+   "serie": "Hacks",
+   "color": "#865a82",
+   "forma": "blazer",
+   "gancho": "El placer de vestir",
+   "estilo": "Chaqueta llamativa, pantalón y joyería protagonista. Reinterpretación editorial, no un look exacto de un episodio.",
+   "piezas": [
+    {
+     "tipo": "Sastrería expresiva",
+     "buscar": "Chaqueta llamativa, pantalón y joyería protagonista.",
+     "ajuste": "Comprueba largo de torso y manga, espacio en pecho y abdomen, amplitud de cadera y movilidad de brazos."
+    }
+   ],
+   "hack": {
+    "titulo": "Añade un broche o pasamanería desmontable",
+    "dificultad": "Baja",
+    "reversible": "Sí",
+    "pasos": [
+     "Añade un broche o pasamanería desmontable."
+    ]
+   },
+   "fuentes": [],
+   "nota_fuente": "Sin datos verificados sobre el vestuario del personaje. Página en prueba.",
+   "items": [],
+   "grupo": "pruebas",
+   "tags": [
+    "Sastrería",
+    "Color"
+   ],
+   "hack_facil": true
+  },
+  {
+   "slug": "sonsoles",
+   "nombre": "Sonsoles",
+   "serie": "Y ahora Sonsoles",
+   "color": "#bca175",
+   "forma": "blazer",
+   "gancho": "Moda cotidiana",
+   "estilo": "Jersey de punto, pantalón amplio y accesorios discretos. Reinterpretación editorial, no un look exacto de un episodio.",
+   "piezas": [
+    {
+     "tipo": "Punto y sastrería",
+     "buscar": "Jersey de punto, pantalón amplio y accesorios discretos.",
+     "ajuste": "Comprueba largo de torso y manga, espacio en pecho y abdomen, amplitud de cadera y movilidad de brazos."
+    }
+   ],
+   "hack": {
+    "titulo": "Transforma un jersey con un cuello desmontable",
+    "dificultad": "Baja",
+    "reversible": "Sí",
+    "pasos": [
+     "Transforma un jersey con un cuello desmontable."
+    ]
+   },
+   "fuentes": [],
+   "nota_fuente": "Sin datos verificados sobre el vestuario del personaje. Página en prueba.",
+   "items": [
+    {
+     "comercio": "H&M",
+     "titulo": "Pantalón sastre marrón oscuro de pierna ancha",
+     "url": "https://www2.hm.com/es_es/productpage.1330513001.html",
+     "precio": "29,99 €",
+     "nota": "Para el pantalón amplio.",
+     "visto": "2026-12-15"
+    }
+   ],
+   "grupo": "pruebas",
+   "tags": [
+    "Cotidiano",
+    "Sastrería"
+   ],
+   "hack_facil": true
+  }
+ ]
+}

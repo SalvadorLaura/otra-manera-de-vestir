@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Liz, Terapia sin filtros</title>
+<meta name="claude:search" content="Estilo de Liz (Terapia sin filtros): prendas clave, cómo adaptarlas a tu cuerpo y un hack de armario.">
+<meta name="description" content="Estilo de Liz (Terapia sin filtros): prendas clave, cómo adaptarlas a tu cuerpo y un hack de armario.">
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+<header class="top"><a class="brand" href="index.html">OTRA MANERA <small>/ de vestir</small></a><nav><a href="pide-una-prenda.html">Pide una prenda</a><button id="favbtn" type="button">Mis favoritos</button></nav></header>
+<main><div class="wrap">
+<div class="pg"><div><svg viewBox="0 0 240 290" role="img" aria-label="Ilustración esquemática de una combinación de ropa" xmlns="http://www.w3.org/2000/svg"><rect width="240" height="290" fill="#2d7a6b"/><circle cx="120" cy="135" r="100" fill="#fff" opacity=".13"/><path d="M86 46 L52 64 30 157 57 164 72 105 70 178 170 178 168 105 183 164 210 157 188 64 154 46 120 79Z" fill="#f2e7d4" stroke="#40392f" stroke-width="2"/><path d="M86 46 L120 79 103 124 76 65 M154 46 L120 79 137 124 164 65 M120 79V178" fill="none" stroke="#40392f" stroke-width="2"/><path d="M78 187 H162 L170 270 H132 L120 214 108 270 H70Z" fill="#292d32"/><circle cx="128" cy="139" r="3" fill="#40392f"/><circle cx="128" cy="157" r="3" fill="#40392f"/></svg></div><div><p class="muted">Terapia sin filtros</p><h1 style="font:38px Georgia,serif;margin:0 0 8px">Liz</h1><p>Casual con carácter</p><button type="button" id="favtog"></button></div></div>
+<h2>Dónde conseguirlo</h2><ul class="shop"><li><a rel="nofollow noopener" target="_blank" href="https://www2.hm.com/es_es/productpage.1302939001.html"><strong>Americana de pana marrón oscuro</strong></a><br><span class="muted">H&amp;M · 44,99 €. Solapa de muesca, botonadura sencilla, forrada.</span></li><li><a rel="nofollow noopener" target="_blank" href="https://shop.mango.com/es/es/p/mujer/vaqueros/straight/jeans-rectos-tiro-medio/37005888/TM/00"><strong>Jeans rectos tiro medio (azul medio)</strong></a><br><span class="muted">Mango · 29,99 €. Para combinar con la americana. Pocas unidades en varias tallas.</span></li></ul><p class="muted">Enlaces comprobados el 15/12/2026, sin aviso de agotado. Precio y stock pueden cambiar.</p>
+<h2>Su estilo</h2><p>Americana de pana marrón, camisa y vaqueros rectos. Es una reinterpretación editorial del estilo del personaje, no un look exacto de un episodio.</p><p class="note">Sin datos verificados sobre el vestuario del personaje. Página en prueba.</p>
+<h2>Prendas clave</h2><div class="look"><h3>Americana de pana y denim</h3><p><span class="label">Qué buscar.</span> Pana de canalé fino, hombro natural, vaqueros rectos de tiro medio. Una camisa lisa debajo basta.</p><p><span class="label">A tu manera.</span> Comprueba largo de torso y manga, espacio en pecho y abdomen, amplitud de cadera y movilidad de brazos.</p></div>
+<h2>Hackea el look</h2>
+<div class="hack"><h3>Puños de canalé en una americana propia</h3><p class="muted">Dificultad: Baja. Reversible: Sí, si hilvanas antes de coser.</p><ol><li>Hilvana el canalé en el puño y prueba cómo cae.</li><li>Comprueba el paso de la mano y el forro.</li><li>Cose solo cuando el ajuste sea el que quieres.</li></ol></div>
+
+<p style="margin-top:28px"><a class="btn" href="index.html">Volver a la portada</a></p>
+</div></main>
+<footer>
+<p><strong>Aviso de afiliación.</strong> Algunos enlaces de esta web son de afiliado: si compras a través de ellos, podemos recibir una comisión sin coste extra para ti.</p>
+<p>Proyecto editorial independiente, sin relación con las series, cadenas o marcas citadas. No usamos fotografías de las series: las ilustraciones son propias. Los looks son reinterpretaciones, no identificaciones exactas salvo indicación expresa.</p>
+<ul><li><a href="aviso-legal.html">Aviso legal</a></li><li><a href="privacidad.html">Privacidad</a></li><li><a href="cookies.html">Cookies</a></li></ul>
+</footer>
+<dialog id="favdlg" style="border:0;border-radius:14px;background:#f5f0e9;color:#292923;max-width:640px;width:94%;padding:22px"></dialog>
+<script>
+var CH=[{"s": "vicky", "n": "Vicky", "t": "Envidiosa"}, {"s": "sylvie", "n": "Sylvie Grateau", "t": "Emily in Paris"}, {"s": "carrie", "n": "Carrie Bradshaw", "t": "Sexo en Nueva York y And Just Like That"}, {"s": "liz", "n": "Liz", "t": "Terapia sin filtros"}, {"s": "maeve", "n": "Maeve", "t": "Tierra de mafiosos"}, {"s": "margo", "n": "Margo", "t": "The Hunting Wives"}, {"s": "luz", "n": "Luz", "t": "Machos Alfa"}, {"s": "gaby", "n": "Gaby", "t": "Terapia sin filtros"}, {"s": "deborah", "n": "Deborah", "t": "Hacks"}, {"s": "sonsoles", "n": "Sonsoles", "t": "Y ahora Sonsoles"}];
+function getFav(){try{return JSON.parse(localStorage.getItem('fav')||'[]')}catch(x){return []}}
+function setFav(a){try{localStorage.setItem('fav',JSON.stringify(a))}catch(x){}}
+document.getElementById('favbtn').onclick=function(){
+ var f=getFav(),d=document.getElementById('favdlg');
+ var l=CH.filter(function(c){return f.indexOf(c.s)>-1}).map(function(c){return '<li><a href="'+c.s+'.html">'+c.n+'</a> <span class="muted">'+c.t+'</span></li>'}).join('');
+ d.innerHTML='<button type="button" id="favx" style="float:right">Cerrar</button><h2 style="margin-top:0">Mis favoritos</h2>'+(l?'<ul>'+l+'</ul>':'<p>Todavía no has guardado ninguno.</p>');
+ document.getElementById('favx').onclick=function(){d.close()};
+ if(d.showModal)d.showModal();
+};
+
+var SL="liz",tb=document.getElementById('favtog');
+function ref(){tb.textContent=getFav().indexOf(SL)>-1?'Quitar de favoritos':'Guardar favorito'}
+tb.onclick=function(){var f=getFav(),i=f.indexOf(SL);if(i>-1)f.splice(i,1);else f.push(SL);setFav(f);ref()};ref();
+</script>
+<!-- Cloudflare Web Analytics: pega aqui el snippet (data/site.json, analytics_token) -->
+</body>
+</html>
