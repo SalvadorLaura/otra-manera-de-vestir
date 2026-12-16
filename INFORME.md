@@ -16,3 +16,13 @@
 - Sigue sin poder ejecutarse: suggestqueries.google.com continúa bloqueado (shell sin salida, WebFetch sin permiso concedido). Sin datos, sin data/demanda.json.
 - Comprobado: el repositorio está clonado, el commit funciona y el push a main funciona (el de la ejecución anterior se aceptó).
 - Necesita Laura: permitir el dominio suggestqueries.google.com y aprobar el permiso de WebFetch para ese host.
+
+## 2026-12-16 CAZADOR, VERIFICADOR y CONSTRUCTOR (ejecución automática)
+- No se pudo verificar ningún enlace. Se intentaron abrir las 8 URLs distintas del catálogo con WebFetch y las 8 fallaron antes de llegar a la tienda: el permiso de acceso a la web no fue respondido (PROVENANCE_REQUIRED). No se intentó otra vía.
+- Catálogo sin cambios. No se ha retirado nada (el fallo es del entorno, no indica agotado) y no se han actualizado precios ni el campo visto: la última comprobación sigue siendo del 15/12.
+- Sin prendas nuevas: la regla exige abrir la ficha. Siguen con menos de 2: Carrie, Margo, Gaby, Deborah (0) y Sylvie, Maeve, Sonsoles (1).
+- build.py ejecutado sin errores; dist no cambia.
+- RADAR: no existe data/demanda.json, no hay personajes propuestos que anotar.
+- Monetización: no existe data/afiliacion.json, inactiva.
+- Observado al revisar dist, sin tocar: el enlace de la fuente de vicky.html lleva el nombre de una actriz dentro de la URL (no en el texto visible), posible choque con la regla 5. Y "Sonsoles / Y ahora Sonsoles" parece corresponder a una presentadora real y no a un personaje de ficción.
+- Necesita Laura: dar permiso de WebFetch a la tarea para shop.mango.com, www.mangooutlet.com, www2.hm.com y www.cos.com (y las demás tiendas donde buscar). Sin eso, el verificador no puede funcionar sin nadie delante.
