@@ -26,3 +26,8 @@
 - Monetización: no existe data/afiliacion.json, inactiva.
 - Observado al revisar dist, sin tocar: el enlace de la fuente de vicky.html lleva el nombre de una actriz dentro de la URL (no en el texto visible), posible choque con la regla 5. Y "Sonsoles / Y ahora Sonsoles" parece corresponder a una presentadora real y no a un personaje de ficción.
 - Necesita Laura: dar permiso de WebFetch a la tarea para shop.mango.com, www.mangooutlet.com, www2.hm.com y www.cos.com (y las demás tiendas donde buscar). Sin eso, el verificador no puede funcionar sin nadie delante.
+
+## 2026-12-21 RADAR (ejecución automática)
+- No se pudo ejecutar. Se hizo una sola consulta de prueba con WebFetch ("la ropa de la serie") y falló: el permiso para abrir suggestqueries.google.com no se respondió a tiempo (PROVENANCE_REQUIRED). No se lanzaron las demás consultas ni se usó otra fuente.
+- Cambios: solo esta entrada. No existe data/demanda.json: no hay señales OBSERVADAS y no se inventan datos.
+- Necesita Laura: lanzar el RADAR estando delante para aprobar el permiso cuando salga, o decidir otra forma de obtener el autocompletado. Mientras la tarea corra sola y el permiso quede sin responder, seguirá fallando.
