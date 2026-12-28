@@ -41,3 +41,9 @@
 - Monetización: no existe data/afiliacion.json, inactiva.
 - Pendiente desde el 16/12 sin tocar: la URL de la fuente de vicky.html lleva un nombre de actriz (regla 5) y "Sonsoles" parece una presentadora real, no un personaje.
 - Necesita Laura: dar permiso de acceso web a la tarea para las tiendas (shop.mango.com, www.mangooutlet.com, www2.hm.com, www.cos.com). Mientras la tarea corra sola con el permiso sin responder, el verificador no puede funcionar.
+
+## 2026-12-28 RADAR (ejecución automática)
+- No se pudo ejecutar. Se hizo una sola consulta de prueba con WebFetch ("la ropa de la serie") y falló: el permiso para abrir suggestqueries.google.com no se respondió a tiempo (PROVENANCE_REQUIRED). No se lanzaron las demás consultas ni se usó otra fuente.
+- Cambios: solo esta entrada. No existe data/demanda.json: no hay señales OBSERVADAS y no se inventan datos.
+- Es la cuarta ejecución seguida del RADAR con el mismo fallo (15/12, 15/12, 21/12, 28/12).
+- Necesita Laura: lanzar el RADAR estando delante para aprobar el permiso, o decidir otra forma de obtener el autocompletado. Mientras la tarea corra sola, seguirá fallando.
